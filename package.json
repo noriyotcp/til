@@ -57,7 +57,7 @@
     "remark-directive": "^4.0.0",
     "remark-math": "^6.0.0",
     "sanitize-html": "^2.18.1",
-    "satori": "^0.63.2",
+    "satori": "^0.64.3",
     "satori-html": "^0.3.2",
     "tailwindcss": "^4.1.11",
     "typescript": "^7.0.2",
