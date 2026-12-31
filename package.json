@@ -28,7 +28,7 @@
     "@astrojs/ts-plugin": "^1.11.1",
     "@expo-google-fonts/jetbrains-mono": "^0.4.1",
     "@expressive-code/plugin-line-numbers": "^0.44.4",
-    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource-variable/jetbrains-mono": "^6.0.1",
     "@pagefind/default-ui": "^1.6.0",
     "@resvg/resvg-js": "^2.6.2",
     "@tailwindcss/vite": "^4.3.5",
