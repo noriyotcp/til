@@ -42,7 +42,7 @@
     "gemoji": "^8.1.0",
     "hast-util-from-html-isomorphic": "^2.0.0",
     "hastscript": "^9.0.3",
-    "markdown-it": "^15.1.1",
+    "markdown-it": "^15.2.2",
     "mdast-util-directive": "^3.2.1",
     "mdast-util-to-string": "^4.0.0",
     "react": "^19.3.1",
